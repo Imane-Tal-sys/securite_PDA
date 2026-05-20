@@ -1,0 +1,47 @@
+# ── Environnement Python ──────────────────────────
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# ── Secrets et configuration ──────────────────────
+.env
+*.env
+
+# ── Clés cryptographiques RSA ─────────────────────
+keys/
+# Si tu veux versionner uniquement la clé publique :
+# keys/
+# !keys/public.pem
+
+# ── Base de données locale (mode dégradé) ─────────
+*.db
+*.sqlite3
+
+# ── Logs de sécurité ──────────────────────────────
+*.log
+logs/
+
+# ── Docker (volumes locaux) ───────────────────────
+.docker/
+
+# ── VS Code ───────────────────────────────────────
+.vscode/
+*.code-workspace
+
+# ── Système d'exploitation ────────────────────────
+.DS_Store          # macOS
+Thumbs.db          # Windows
+desktop.ini
+
+# ── Tests et couverture ───────────────────────────
+.pytest_cache/
+.coverage
+htmlcov/
+
+# ── Distribution Python ───────────────────────────
+dist/
+build/
+*.egg-info/
